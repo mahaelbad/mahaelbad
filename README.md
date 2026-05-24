@@ -1,5 +1,5 @@
 <h1 align="center">Maha Elbadry 👩‍💻</h1>
-<h3 align="center">AI Engineer | Computer Vision Enthusiast</h3>
+<h3 align="center">AI Engineer</h3>
 
 ---
 
